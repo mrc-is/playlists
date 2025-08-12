@@ -1,0 +1,181 @@
+javascript:var win = window.open('', 'Muaiqly', 'width=400,height=248,left=700,top=10');
+win.document.write("
+<body onload ='setTimeout(function(){window.close();}, 5000);iQuit();' onclick = ''>
+<dialog open>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=-hn-RISR2Ms'><sup style='text-align:center;'>Surah 1. Al-Fatiha</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=sAUieDEoyF8'><sup style='text-align:center;'>Surah 2. Al-Baqarah 1/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=R0BcJjO21X8'><sup style='text-align:center;'>Surah 2. Al-Baqarah 2/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=T5Nhk-l7-t4'><sup style='text-align:center;'>Surah 2. Al-Baqarah 3/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=zb7CpDuKtAc'><sup style='text-align:center;'>Surah 2. Al-Baqarah 4/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=O991C8PKgfw'><sup style='text-align:center;'>Surah 2. Al-Baqarah 5/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4B6rNx5Saoc'><sup style='text-align:center;'>Surah 2. Al-Baqarah 6/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=TAwPAT-_ZQspan'><sup style='text-align:center;'>Surah 2. Al-Baqarah 7/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=2_z-efiRahw'><sup style='text-align:center;'>Surah 2. Al-Baqarah 8/8</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ms-IxdAgc28'><sup style='text-align:center;'>Surah 3. Ali Imran 1/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=TsRVMWL73vY'><sup style='text-align:center;'>Surah 3. Ali Imran 2/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=V22kp5EnRrs'><sup style='text-align:center;'>Surah 3. Ali Imran 3/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=W24h3DVr5rU'><sup style='text-align:center;'>Surah 3. Ali Imran 4/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=zCUiNA9PiCspan'><sup style='text-align:center;'>Surah 3. Ali Imran 5/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=BXzAtyR8TP4'><sup style='text-align:center;'>Surah 3. Ali Imran 6/6</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=vzN6jA5Abz4'><sup style='text-align:center;'>Surah 4. An Nisa' 1/5</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=F1KYu9Qhcc4'><sup style='text-align:center;'>Surah 4. An Nisa' 2/5</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=839fYXzX0O4'><sup style='text-align:center;'>Surah 4. An Nisa' 3/5</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_2IV3kIkjsM'><sup style='text-align:center;'>Surah 4. An Nisa' 4/5</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=YgiK2HfwGvQ'><sup style='text-align:center;'>Surah 4. An Nisa' 5/5</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=iuMwdEdTFNc'><sup style='text-align:center;'>Surah 5. Al-Ma'idah 1/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=dNIeF94pBQ0'><sup style='text-align:center;'>Surah 5. Al-Ma'idah 2/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=k-BTtayI6k4'><sup style='text-align:center;'>Surah 5. Al-Ma'idah 3/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=DzWEqk37r2g'><sup style='text-align:center;'>Surah 5. Al-Ma'idah 4/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=6MPO5_QIXvY'><sup style='text-align:center;'>Surah 6. Al-'An'am 1/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=qVfiLvnc0dc'><sup style='text-align:center;'>Surah 6. Al-'An'am 2/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=dZJ4vKvrUCspan'><sup style='text-align:center;'>Surah 6. Al-'An'am 3/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=bguO28vBLD8'><sup style='text-align:center;'>Surah 6. Al-'An'am 4/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=scRWBQULRwspan'><sup style='text-align:center;'>Surah 7. Al-'A'raf 1/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=UvLp0I1anj8'><sup style='text-align:center;'>Surah 7. Al-'A'raf 2/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=fgVZjLFshdY'><sup style='text-align:center;'>Surah 7. Al-'A'raf 3/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=5WuAvQh0Ujspan'><sup style='text-align:center;'>Surah 7. Al-'A'raf 4/4</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9KE6-D85eCs'><sup style='text-align:center;'>Surah 8. Al-'Anfal 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=aHP_pHwboMI'><sup style='text-align:center;'>Surah 8. Al-'Anfal 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=h4ua0NZ3qik'><sup style='text-align:center;'>Surah 9. At-Tawbah 1/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=O0tnTjwiNCg'><sup style='text-align:center;'>Surah 9. At-Tawbah 2/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=qVTRcJFKEbc'><sup style='text-align:center;'>Surah 9. At-Tawbah 3/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=TGjyRDXkCjo'><sup style='text-align:center;'>Surah 10. Yunus 1/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=2_p3JoqAZ_g'><sup style='text-align:center;'>Surah 10. Yunus 2/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_6e4Nnpf6Qk'><sup style='text-align:center;'>Surah 10. Yunus 3/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=EP6NXtwOYkQ'><sup style='text-align:center;'>Surah 11. Hud 1/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=S89VvXEJC7M'><sup style='text-align:center;'>Surah 11. Hud 2/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=pjMcvS3Zy60'><sup style='text-align:center;'>Surah 11. Hud 3/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=g86FBOZE8kc'><sup style='text-align:center;'>Surah 12. Yusuf 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=of9IxfHLbMI'><sup style='text-align:center;'>Surah 12. Yusuf 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=fUSeCc3_CXo'><sup style='text-align:center;'>Surah 13. Ar-Ra'd</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=NB_6tbdx_tI'><sup style='text-align:center;'>Surah 14. 'Ibrahim</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=lvom_rirBms'><sup style='text-align:center;'>Surah 15. Al-Hijr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9JovpjgrBJ8'><sup style='text-align:center;'>Surah 16. An-Nahl 1/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=je3wS3jUPLE'><sup style='text-align:center;'>Surah 16. An-Nahl 2/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Dde7AVILzaM'><sup style='text-align:center;'>Surah 16. An-Nahl 3/3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_nqpiDLIKuc'><sup style='text-align:center;'>Surah 17. Al-'Isra' 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=m_slWtek09s'><sup style='text-align:center;'>Surah 17. Al-'Isra' 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0wPT0awT34E'><sup style='text-align:center;'>Surah 18. Al-Kahf 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=prtrr3lwup0'><sup style='text-align:center;'>Surah 18. Al-Kahf 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=U3uHYyrIiJc'><sup style='text-align:center;'>Surah 19. Maryam 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ee-pWyzQcPI'><sup style='text-align:center;'>Surah 19. Maryam 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=7yADg6fvDoE'><sup style='text-align:center;'>Surah 20. Taha 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=7zPQwgkIRu8'><sup style='text-align:center;'>Surah 20. Taha 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=5L02LBFpaSU'><sup style='text-align:center;'>Surah 21. Al-'Anbiya 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=WXq-5HaYfvU'><sup style='text-align:center;'>Surah 21. Al-'Anbiya 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Dd2C7Gj9XGspan'><sup style='text-align:center;'>Surah 22. Al-Haj 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=F8jC9EyDDLk'><sup style='text-align:center;'>Surah 22. Al-Haj 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=nLSJUPq31_w'><sup style='text-align:center;'>Surah 23. Al-Mu'minun 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=SWjTg3byl38'><sup style='text-align:center;'>Surah 23. Al-Mu'minun 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9_jT7xMuTcQ'><sup style='text-align:center;'>Surah 24. An-Nur 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=7b6wuVeuxy4'><sup style='text-align:center;'>Surah 24. An-Nur 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9CctoiXDtKE'><sup style='text-align:center;'>Surah 25. Al-Furqan 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=1X4DP1IBfyM'><sup style='text-align:center;'>Surah 25. Al-Furqan 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ej5NpWVxFC0'><sup style='text-align:center;'>Surah 26. Ash-Shu'ara' 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=uIy5OYF26Ug'><sup style='text-align:center;'>Surah 26. Ash-Shu'ara' 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=bb43NndEQ-c'><sup style='text-align:center;'>Surah 27. An-Naml 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=cxkjKltJpespan'><sup style='text-align:center;'>Surah 27. An-Naml 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=k5dc89QkYUc'><sup style='text-align:center;'>Surah 28. Al-Qasas 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=P28xyHSFUoI'><sup style='text-align:center;'>Surah 28. Al-Qasas 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=61MSLhyFSdc'><sup style='text-align:center;'>Surah 29. Al-'Ankabut 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Ja7cXlfuy7U'><sup style='text-align:center;'>Surah 29. Al-'Ankabut 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=mj5JJxg85K0'><sup style='text-align:center;'>Surah 30. Ar-Rum</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=pbQ8bym36fc'><sup style='text-align:center;'>Surah 31. Luqman</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=iKdk43F5KCQ'><sup style='text-align:center;'>Surah 32. As-Sajdah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=2IJO4MiRNRM'><sup style='text-align:center;'>Surah 33. Al-'Ahzab 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=dbdcIyH64SU'><sup style='text-align:center;'>Surah 33. Al-'Ahzab 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=TpdyLPmClh8'><sup style='text-align:center;'>Surah 34. Saba'</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ZBs7r3FJNCc'><sup style='text-align:center;'>Surah 35. Fatir</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=eV8PfLXqXVc'><sup style='text-align:center;'>Surah 36. Ya-Sin</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=jKKsbIvVJYE'><sup style='text-align:center;'>Surah 37. As-Saffat 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Cu8hPe5Gs8k'><sup style='text-align:center;'>Surah 37. As-Saffat 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=-IcNF1gFDuk'><sup style='text-align:center;'>Surah 38. Sad</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=R6zEIv30PL4'><sup style='text-align:center;'>Surah 39. Az-Zumar 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=y-WFYIIx0uc'><sup style='text-align:center;'>Surah 39. Az-Zumar 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=u6f27-rCyEI'><sup style='text-align:center;'>Surah 40. Ghafir 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ciGB4ZM_1b4'><sup style='text-align:center;'>Surah 40. Ghafir 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Bnuc8ChILKU'><sup style='text-align:center;'>Surah 41. Fussilat</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=GK3OAm-SuaI'><sup style='text-align:center;'>Surah 42. Ash-Shuraa</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=mcDMj8QimCs'><sup style='text-align:center;'>Surah 43. Az-Zukhruf 1/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4X9qghZBA5g'><sup style='text-align:center;'>Surah 43. Az-Zukhruf 2/2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ZdY8Sxba38E'><sup style='text-align:center;'>Surah 44. Ad-Dukhan</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=wBWs2is77F4'><sup style='text-align:center;'>Surah 45. Al-Jathiyah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=idEHg3b8T2c'><sup style='text-align:center;'>Surah 46. Al-'Ahqaf</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=jrnjjS0IoGE'><sup style='text-align:center;'>Surah 47. Muhammad</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=OqI3NG53QsE'><sup style='text-align:center;'>Surah 48. Al-Fath</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=a5VpbEBHDZw'><sup style='text-align:center;'>Surah 49. Al-Hujurat</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=MsmqEppTrIk'><sup style='text-align:center;'>Surah 50. Qaf</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=d7VENpXOHC0'><sup style='text-align:center;'>Surah 51. Adh-Dhariyat</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=K-4nlxgAo7M'><sup style='text-align:center;'>Surah 52. At-Tur</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=rtZ6hiZtQec'><sup style='text-align:center;'>Surah 53. An-Najm</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4dlDK9yo3zo'><sup style='text-align:center;'>Surah 54. Al-Qamar</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Wh_xb3EVIxs'><sup style='text-align:center;'>Surah 55. Ar-Rahman</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Qj_03OTtkdg'><sup style='text-align:center;'>Surah 56. Al-Waqi'ah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0h0WP1G5r6o'><sup style='text-align:center;'>Surah 57. Al-Hadid</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=VBrdTvHZseo'><sup style='text-align:center;'>Surah 58. Al-Mujadila - </sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=WJVKcR8M4Hw'><sup style='text-align:center;'>Surah 59. Al-Hashr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=qyDWOfXp6bo'><sup style='text-align:center;'>Surah 60. Al-Mumtahanah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=iv199JRT5oY'><sup style='text-align:center;'>Surah 61. As-Saf</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=uO3PEfPrZWE'><sup style='text-align:center;'>Surah 62. Al-Jumu'ah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=WOliYXQUcBE'><sup style='text-align:center;'>Surah 63. Al-Munafiqun</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=g94m7fpgqN8'><sup style='text-align:center;'>Surah 64. At-Taghabun</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=EDIKp-A6wEk'><sup style='text-align:center;'>Surah 65. At-Talaq</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=k76j-m1Wjhc'><sup style='text-align:center;'>Surah 66. At-Tahrim</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=OMJJ40AX4t4'><sup style='text-align:center;'>Surah 67. Al-Mulk</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=vL0wk6Gi9IQ'><sup style='text-align:center;'>Surah 68. Al-Qalam</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=BhZM-3qEwuM'><sup style='text-align:center;'>Surah 69. Al-Haqqah - </sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=LIos2gm21K4'><sup style='text-align:center;'>Surah 70. Al-Ma'arij - </sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=H475bgc4wRs'><sup style='text-align:center;'>Surah 71. Nuh</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Ez_AZ41ydrs'><sup style='text-align:center;'>Surah 72. Al-Jinn</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ZnLGQWDLyO0'><sup style='text-align:center;'>Surah 73. Al-Muzzammil</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=QJTwbVkZvCc'><sup style='text-align:center;'>Surah 74. Al-Muddaththir</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=eLAa78d9aao'><sup style='text-align:center;'>Surah 75. Al-Qiyamah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=7VUjloSXJCw'><sup style='text-align:center;'>Surah 76. Al-'Insan</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4utsUImGQpI'><sup style='text-align:center;'>Surah 77. Al-Mursalat</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=dxIkD5DKTAo'><sup style='text-align:center;'>Surah 78. An-Naba'</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_0v0lzfKlPc'><sup style='text-align:center;'>Surah 79. An-Nazi'at</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=JbRnS7kGFnk'><sup style='text-align:center;'>Surah 80. 'Abasa</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=1O7XiICBJt0'><sup style='text-align:center;'>Surah 81. At-Takwir</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Fz4fJVbtsKc'><sup style='text-align:center;'>Surah 82. Al-'Infitar</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=QgH6Uvfl1Zg'><sup style='text-align:center;'>Surah 83. Al-Mutaffifin</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=KA6n0qQPwaspan'><sup style='text-align:center;'>Surah 84. Al-'Inshiqaq</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_Sz_eW_VVmc'><sup style='text-align:center;'>Surah 85. Al-Buruj</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Eo_klnLledM'><sup style='text-align:center;'>Surah 86. At-Tariq</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=E2VpAUn8d1I'><sup style='text-align:center;'>Surah 87. Al-'A'la</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=pn8u5UHIgLs'><sup style='text-align:center;'>Surah 88. Al-Ghashiyah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=YYSng8Oz2y0'><sup style='text-align:center;'>Surah 89. Al-Fajr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=n7e35qTEw3g'><sup style='text-align:center;'>Surah 90. Al-Balad</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=1wwzNmFt5Espan'><sup style='text-align:center;'>Surah 91. Ash-Shams</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=-D8o9CerHX8'><sup style='text-align:center;'>Surah 92. Al-Layl</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=yFl2gQ41zH4'><sup style='text-align:center;'>Surah 93. Ad-Duhaa</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=PMm8U7N2-S8'><sup style='text-align:center;'>Surah 94. Ash-Sharh</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=PDNO7wKhpP4'><sup style='text-align:center;'>Surah 95. At-Tin</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ZYrMffHPJ5c'><sup style='text-align:center;'>Surah 96. Al-'Alaq</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=RZjGVbEVoVg'><sup style='text-align:center;'>Surah 97. Al-Qadr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=GvKkss2QUe4'><sup style='text-align:center;'>Surah 98. Al-Bayyinah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0eckNy87t5I'><sup style='text-align:center;'>Surah 99. Az-Zalzalah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4PAQ5Xu37UY'><sup style='text-align:center;'>Surah 100. Al-'Adiyat</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=xl2a3k2rjwo'><sup style='text-align:center;'>Surah 101. Al-Qari'ah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=r9Yy_gLDe3Y'><sup style='text-align:center;'>Surah 102. At-Takathur</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Xj5XU9Y5wlM'><sup style='text-align:center;'>Surah 103. Al-'Asr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ELXY_1IWSYo'><sup style='text-align:center;'>Surah 104. Al-Humazah</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=fDaTyfkjDVspan'><sup style='text-align:center;'>Surah 105. Al-Fil</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=XJdIV292lwY'><sup style='text-align:center;'>Surah 106. Quraysh</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=knCYFHxUSOs'><sup style='text-align:center;'>Surah 107. Al-Ma'un</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=UQ6M02XoMgk'><sup style='text-align:center;'>Surah 108. Al-Kawthar</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=bOpvER5oPXU'><sup style='text-align:center;'>Surah 109. Al-Kafirun</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=15FFjssbdMY'><sup style='text-align:center;'>Surah 110. An-Nasr</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=CSYuel6W1Ck'><sup style='text-align:center;'>Surah 111. Al-Masad</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=S9k52ZExvV4'><sup style='text-align:center;'>Surah 112. Al-'Ikhlas-</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=GLdfGKBSxFspan'><sup style='text-align:center;'>Surah 113. Al-Falaq</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=LRFe_ZZwNyw'><sup style='text-align:center;'>Surah114. An-Nas</sup></span><br>
+<style>a{text-decoration:none;}</style>
+</dialog>
+<script>
+function goto(clicked_id){
+var vID2 = clicked_id.split('=',2).pop();
+window.open('https://www.ravbug.com/yt-audio/?v=' +vID2, '_self','menubar=0,directories=1,location=0,status=0,resizable=1,scrollbars=1,width=200,height=50,titlebar=0,dialog=1');
+win.close();
+}
+</script>
+");win.document.close();

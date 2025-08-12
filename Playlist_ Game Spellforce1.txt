@@ -1,0 +1,39 @@
+javascript:alert('Use CTRL+');var win = window.open('', 'Spellforce1', 'width=400,height=248,left=700,top=10');
+win.document.write("
+<body onload ='setTimeout(function(){window.close();}, 5000);iQuit();' onclick = ''>
+<dialog open>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=jc363Y0UcM4'><sup style='text-align:center;'>SpellForce1: part 1 (Greyfell & Liannon)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=MzgC4st8LMc'><sup style='text-align:center;'>SpellForce1: part 2 (Eloni)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=E7Bp07bg4oI'><sup style='text-align:center;'>SpellForce1: part 3 (Leafshade)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=JUxIfonkCFs'><sup style='text-align:center;'>SpellForce1: part 4 ( The Shiel)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=KCSo6BUqWCU'><sup style='text-align:center;'>SpellForce1: part 5 ( Wildland Pass I)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=HJqk2sP4KqM'><sup style='text-align:center;'>SpellForce1: part 6 ( Wildland Pass II)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=PLyvSt8voAI'><sup style='text-align:center;'>SpellForce1: part 7 (Quests)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=U5rEldp3v2U'><sup style='text-align:center;'>SpellForce1: part 8 (Northern Windwalls)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=smKl1Ec-VwE'><sup style='text-align:center;'>SpellForce1: part 9 (Southern Windwalls)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=rHeexEc49js'><sup style='text-align:center;'>SpellForce1: part 10 (Stoneblade)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Ycef_cO1WlU'><sup style='text-align:center;'>SpellForce1: part 11 (Greydusk Vale)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=8tn4wH7hhdY'><sup style='text-align:center;'>SpellForce1: part 12 (Howling Mounds)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=u5k-CJAvrQI'><sup style='text-align:center;'>SpellForce1: part 13 (Whisper)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Z7XGKV0K7RE'><sup style='text-align:center;'>SpellForce1: part 14 (Quests)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=f8hzFAtkDPk'><sup style='text-align:center;'>SpellForce1: part 15 (Godwall)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=28ysaTvh72o'><sup style='text-align:center;'>SpellForce1: part 16 (Mulandir)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=i9aeTztyvVI'><sup style='text-align:center;'>SpellForce1: part 17 (Farlorne's Hope)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0qsxiMFYV98'><sup style='text-align:center;'>SpellForce1: part 18 (The rift)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0OTobIefJy8'><sup style='text-align:center;'>SpellForce1: part 20 (Frost Marshes)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=VHSmp_STEsc'><sup style='text-align:center;'>SpellForce1: part 19 (Quests)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=RZ0B9pKIQhg'><sup style='text-align:center;'>SpellForce1: part 21 (Sothern Godmark)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=JE6YJ8ei0rs'><sup style='text-align:center;'>SpellForce1: part 22 (Nightwhisper Dale)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0vBntH2gux0'><sup style='text-align:center;'>SpellForce1: part 23 (The Breathing Forest)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=Ky1fG3HEFaI'><sup style='text-align:center;'>SpellForce1: part 24 - ending part I (Sharrowdale)</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=I-bQTdmTmdM'><sup style='text-align:center;'>SpellForce1: part 25 - ending part II (Sharrowdale)</sup></span><br>
+<style>a{text-decoration:none;}</style>
+</dialog>
+<script>
+function goto(clicked_id){
+var vID2 = clicked_id.split('=',2).pop();
+window.open('https://www.ravbug.com/yt-audio/?v=' +vID2, '_self','menubar=0,directories=1,location=0,status=0,resizable=1,scrollbars=1,width=200,height=50,titlebar=0,dialog=1');
+win.close();
+}
+</script>
+");win.document.close();

@@ -1,0 +1,78 @@
+javascript:var win = window.open('', 'StandUp', 'width=400,height=248,left=700,top=10');
+win.document.write("
+<body onload ='setTimeout(function(){window.close();}, 5000);iQuit();' onclick = ''>
+<dialog open>
+<span onClick='goto(this.id)' id='Marc Maron From Bleak to Dark' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Marc Maron: From Bleak to Dark</sup></span><br>
+<span onClick='goto(this.id)' id='Beth Stelling If You Didn't Want Me Then' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Beth Stelling: If You Didn't Want Me Then</sup></span><br>
+<span onClick='goto(this.id)' id='Sam Jay Salute Me or Shoot Me' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Sam Jay: Salute Me or Shoot Me</sup></span><br>
+<span onClick='goto(this.id)' id='Gary Gulman Born on 3rd Base' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Gary Gulman: Born on 3rd Base</sup></span><br>
+<span onClick='goto(this.id)' id='Maria Bamford Local Act' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Maria Bamford: Local Act</sup></span><br>
+<span onClick='goto(this.id)' id='Zainab Johnson Hijabs Off' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Zainab Johnson: Hijabs Off</sup></span><br>
+<span onClick='goto(this.id)' id='Mike Birbiglia The Old Man and the Pool' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Mike Birbiglia: The Old Man and the Pool</sup></span><br>
+<span onClick='goto(this.id)' id='John Early Now More Than Ever' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>John Early: Now More Than Ever</sup></span><br>
+<span onClick='goto(this.id)' id='Nate Bargatze Hello World' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Nate Bargatze: Hello World</sup></span><br>
+<span onClick='goto(this.id)' id='Marlon Wayans God Loves Me' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Marlon Wayans: God Loves Me</sup></span><br>
+<span onClick='goto(this.id)' id='Mae Martin SAP' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Mae Martin: SAP</sup></span><br>
+<span onClick='goto(this.id)' id='MoNique My Name Is Mo'Nique' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Mo'Nique: My Name Is Mo'Nique</sup></span><br>
+<span onClick='goto(this.id)' id='John Mulaney Baby J' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>John Mulaney: Baby J</sup></span><br>
+<span onClick='goto(this.id)' id='Chris Fleming Hell' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Chris Fleming: Hell</sup></span><br>
+<span onClick='goto(this.id)' id='Dina Hashem Dark Little Whispers' href='https://minimal-yt.web.app/search?q=' target='_blank'><sup style='text-align:center;'>Dina Hashem: Dark Little Whispers</sup></span><br>
+<p></p>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=C9mHurqZh_0'><sup style='text-align:center;'>Shane Torres: The Blue Eyed Mexican</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9_97zE4GRZk'><sup style='text-align:center;'>Joe Pera: Slow & Steady</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=iWR4AMqfTNA'><sup style='text-align:center;'>Kyle Kinane: Shocks and Struts</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=EsKDNZQhVX0'><sup style='text-align:center;'>Ali Siddiq: The Domino Effect Part 1</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=nvofZaBh7wA'><sup style='text-align:center;'>Ali Siddiq: The Domino Effect Part 2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=cnvWAf2YiCE'><sup style='text-align:center;'>Ali Siddiq: The Domino Effect Part 3</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=htNVHeOC69Q'><sup style='text-align:center;'>Sasheer Zamata:The First Woman</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=fkE8_bHaXiU'><sup style='text-align:center;'>Joe List: Enough For Everybody</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0MOGB0nBHpg'><sup style='text-align:center;'>Joe List: This Year's Material</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=4Xo3Fq7GGWk'><sup style='text-align:center;'>Sam Morril: I Got This</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=YACippNlVGA'><sup style='text-align:center;'>Brian Posehn | Posehna Non Grata</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=ZtlUKRxYnVw'><sup style='text-align:center;'>Greg Warren | The Salesman</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=tDolNU89SXI'><sup style='text-align:center;'>Mark Normand: Out To Lunch</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=y2YtIBYM4w0'><sup style='text-align:center;'>Ari Shaffir - JEW</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0Dybn3Atj9k'><sup style='text-align:center;'>Dustin Nickerson | Runs in the Family</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=EsKDNZQhVX0'><sup style='text-align:center;'>Ali Siddiq - Domino Effect Part 1</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=nvofZaBh7wA'><sup style='text-align:center;'>Ali Siddiq - Domino Effect Part 2</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=M5pI5Dj5JTk'><sup style='text-align:center;'>Mike Vecchione | The Attractives</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=zKlXRfefpdA'><sup style='text-align:center;'>Kyle Kinane || Trampoline In A Ditch</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=iWR4AMqfTNA'><sup style='text-align:center;'>Kyle Kinane | Shocks & Struts</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=AaqlUjQquG4'><sup style='text-align:center;'>STREAMING: 12 Hours of This Is Not Happening</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=rbTe4dtyDV4'><sup style='text-align:center;'>Big Jay Oakerson: DOG BELLY</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=0gnnFVRlucg'><sup style='text-align:center;'>An Evening With Tim Heidecker</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=-dulGdlC6hs'><sup style='text-align:center;'>Patrice O'Neal Elephant In The Room</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=V_C6D2zc5gs'><sup style='text-align:center;'>Greg Giraldo Mid Life</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=eNpkhX85yf0'><sup style='text-align:center;'>Stavros Halkias - Live At The Lodge Room</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=zKUpf1Vx0vs'><sup style='text-align:center;'>Shane Gillis Live In Austin</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=UYJr8B-iyvY'><sup style='text-align:center;'>What bo burnham</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=M5pI5Dj5JTk'><sup style='text-align:center;'>Mike Vecchione | The Attractives</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=s4zH9mu_0Oc'><sup style='text-align:center;'>Brendan Schaub Gringo Papi</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=fRyIbWy-8QQ'><sup style='text-align:center;'>Killin' Them Softly - Dave Chappelle</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=HaTA-HVCo4w'><sup style='text-align:center;'>Fahim Anwar: Hat Trick</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=IMCm1V6Z1s4'><sup style='text-align:center;'>Rosebud Baker: Whiskey Fists</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=U13lmpFQ6IQ'><sup style='text-align:center;'>Comedy Special UK Stewart Lee</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=TvXhCayQXkc'><sup style='text-align:center;'>Rory Scovel - Live Without Fear</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=K2rxborNVsc'><sup style='text-align:center;'>Matteo Lane: Hair Plugs & Heartache</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=V8yjA_7H-Rc'><sup style='text-align:center;'>Matteo Lane- Advice</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=eMLvjZACr8M'><sup style='text-align:center;'>James Acaster - Unreliable</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=9arVIHLoQxY'><sup style='text-align:center;'>Daniel Sloss: X</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=jsm_1HhG8Cc'><sup style='text-align:center;'>Andy Haynes - The Coward Of Gramercy</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=tZ0YIAo_CuQ'><sup style='text-align:center;'>Colin Geddis || GEDZILLA</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=8sxUfSgJ5to'><sup style='text-align:center;'>Shane Todd: All American</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=krQma_JwX98'><sup style='text-align:center;'>Dan Cummins TRYING TO GET BETTER</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=6XizKz6y0LU'><sup style='text-align:center;'>What The Media Doesn't Show You: Tony Hinchcliffe</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=6XizKz6y0LU'><sup style='text-align:center;'>Tony Hinchcliffe FULL SET Following Peng Dang</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=IKdG1uhkAOQ'><sup style='text-align:center;'>Judah Friedlander America is the Greatest Country In The United States</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=-L5tTb7TCW8'><sup style='text-align:center;'>Raanan Hershberg: Jokes from the Underground</sup></span><br>
+<span onClick='goto(this.id)' id='https://www.youtube.com/watch?v=_0pg26wMXp0'><sup style='text-align:center;'>Jake Mattera | A Soft One</sup></span><br>
+<style>a{text-decoration:none;}</style>
+</dialog>
+<script>
+function goto(clicked_id){
+var vID2 = clicked_id.split('=',2).pop();
+window.open('https://www.ravbug.com/yt-audio/?v=' +vID2, '_self','menubar=0,directories=1,location=0,status=0,resizable=1,scrollbars=1,width=200,height=50,titlebar=0,dialog=1');
+win.close();
+}
+</script>
+");win.document.close();
